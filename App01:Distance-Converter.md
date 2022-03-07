@@ -49,7 +49,7 @@ One Sample Conversion with valid data
 ![Screen shot 1] (heading Screenshort.png)
 
 
-![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
+![Screen Shot](https://github.com/Jyotidevi001/BNU_CO543-ConsoleApps15/blob/d6f9cf1a2bcfd7a7a4130c9c7a839b69e08f4f0d/Main%20screenshort.png)
 ### Screen Shot 2 
 Entering an invalid distance. 
 This should show a user entering an invalid number (a negative number or a number containing letters or symbols)
