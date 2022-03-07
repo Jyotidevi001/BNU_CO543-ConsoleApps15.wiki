@@ -46,7 +46,7 @@ Only one of the the following features is required to achieve an outstanding app
 ## Required Screen Shots
 
 One Sample Conversion with valid data
-![Screen shot 1] (https://github.com/Jyotidevi001/BNU_CO543-ConsoleApps15/blob/d6f9cf1a2bcfd7a7a4130c9c7a839b69e08f4f0d/heading%20Screenshort.png)
+![Screen shot 1] (heading Screenshort.png)
 
 
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
