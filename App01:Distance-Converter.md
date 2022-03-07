@@ -44,9 +44,10 @@ Only one of the the following features is required to achieve an outstanding app
 *The student should add a Class diagram of their completed App01 here*
 
 ## Required Screen Shots
-### Screen Shot 1 
+
 One Sample Conversion with valid data
-*The student must replace this screen shot with a similar one containing their name.*
+![Screen shot 1] (https://github.com/Jyotidevi001/BNU_CO543-ConsoleApps15/blob/d6f9cf1a2bcfd7a7a4130c9c7a839b69e08f4f0d/heading%20Screenshort.png)
+
 
 ![Screen Shot](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/App01%203%20Conversion.png)
 ### Screen Shot 2 
