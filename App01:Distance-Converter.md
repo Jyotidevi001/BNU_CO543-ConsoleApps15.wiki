@@ -39,7 +39,7 @@ Only one of the the following features is required to achieve an outstanding app
 ## UML Design
 ### Activity Diagram
 *The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](UML Diagram.vpd (1).png)
+![Activity Diagram](https://github.com/Jyotidevi001/BNU_CO543-ConsoleApps15/blob/d6f9cf1a2bcfd7a7a4130c9c7a839b69e08f4f0d/UML%20Diagram.vpd%20(1).png)
 ### Class Diagram
 *The student should add a Class diagram of their completed App01 here*
 
