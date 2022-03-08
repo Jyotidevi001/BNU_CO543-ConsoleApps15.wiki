@@ -58,7 +58,7 @@ and the system display a sensible error message and prompts the user again.
 ### Screen Shot 3
 Entering an invalid choice of distance unit.
 If choices of distance units are 1 to 3 then entering 4 should lead to an error message and a repeated request for a choice.
-![Screen shot] (https://github.com/Jyotidevi001/BNU_CO543-ConsoleApps15/blob/d6f9cf1a2bcfd7a7a4130c9c7a839b69e08f4f0d/error%20screenshort.png)
+![Screen shot] (https://github.com/Jyotidevi001/BNU_CO543-ConsoleApps15/blob/master/ConsoleAppProject/App01/error%20screenshort.png)
 ### Screen Shot 4
 Screen shots showing that the outstanding features are working
 
